@@ -1,11 +1,13 @@
 Welcome to the CEGS wiki!
 
 ## **Layouts:**
+
  -desktop
 
  -mobile
 
 ## **Homepage:**
+
 -nav bar at top (create account, login, about, faq)
 
 -visual (globe) below nav bar
@@ -15,11 +17,13 @@ Welcome to the CEGS wiki!
 -get started button -> location page
 
 ## **Sidebar:**
+
 -5 icons (overview, flight, hotel, car, album)
 
 -snapshot list of selections (updates info as selected) below icons
 
-**## Location:**
+## **Location:**
+
 -search location (city, state, country)
 
 -globe zooms in on selected location (shows pictures of landmarks/attractions, food, nature) [pop up]
@@ -29,11 +33,13 @@ Welcome to the CEGS wiki!
 -back button -> location page
 
 ## **Create User/Login:** [pop up]
+
 -enter username, e-mail, password
 
 -create user/login button -> flights page
 
-**## Flight:**
+## **Flight:**
+
 -nav bar at top changes (profile, logout)
 
 -tabs/buttons below nav (one way, roundtrip, multitrip)
@@ -44,20 +50,24 @@ Welcome to the CEGS wiki!
 
 -search button -> flight options page
 
-**## Flight Options:**
+## **Flight Options:**
+
 -filter/sort based on price, airlines, stops (default cheapest)
 
 -select flight button -> overpage page
 
 ## **Hotel:**
+
 -location search bar
 
 -check in/check out dates
+
 -number of rooms/guests
 
 -search button -> list of hotels page
 
-**## List of Hotels:**
+## **List of Hotels:**
+
 -filter by cost, rating
 
 -sort by cost, rating
@@ -68,7 +78,8 @@ Welcome to the CEGS wiki!
 
 -select hotel button -> overview page
 
-**## Hotel Detail:**
+## **Hotel Detail:**
+
 -name, rating, cost
 
 -picture (can click through gallery)
@@ -82,6 +93,7 @@ Welcome to the CEGS wiki!
 -side bar has add to plan button -> overview page
 
 ## **Car:**
+
 -enter general info (location, dates)
 
 -select type of car
@@ -91,6 +103,7 @@ Welcome to the CEGS wiki!
 -search button -> list of cars page
 
 ## **List of Cars:**
+
 -filter by type of car, price, passengers (default cheapest)
 
 -sort by type of car, price, passengers
@@ -102,6 +115,7 @@ Welcome to the CEGS wiki!
 -select car button -> overview page
 
 ## **Car Detail:**
+
 -dealer, type of car, price
 
 -picture (only one)
@@ -113,6 +127,7 @@ Welcome to the CEGS wiki!
 -side bar has add to plan button -> overview page
 
 ## **Overview:**
+
 -detailed list of selections
 
 -flight (all flight info) with contact button (link to site), change button (link to flight page), remove button
