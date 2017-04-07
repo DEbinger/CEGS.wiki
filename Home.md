@@ -1,8 +1,8 @@
 Welcome to the CEGS wiki!
 
 ## **Layouts:**
--desktop
--mobile
+  *desktop
+  *mobile
 
 ## **Homepage:**
 -nav bar at top (create account, login, about, faq)
